@@ -1,0 +1,9 @@
+{
+  "name": "riverbank",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Flashcards and studying, kept on your own machine.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}
